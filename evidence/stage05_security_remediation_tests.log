@@ -1,0 +1,143 @@
+﻿python.exe : test_active_selected_models_exist_on_disk_and_match_policy_thresholds (tests.integration.test_stage04_foun
+dation.TestStage04Foundation.test_active_selected_models_exist_on_disk_and_match_policy_thresholds)
+At line:5 char:8
++ $out = & $py -m unittest discover -s "$prod\tests" -t $prod -v 2>&1
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_active_sel...icy_thresholds):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[REAL FILESYSTEM & POLICY CHECK] Verifies active models exist and runtime matches resource_policy.json. ... ok
+test_all_19_ggufs_accounted_for_in_inventory_and_manifest (tests.integration.test_stage04_foundation.TestStage04Foundat
+ion.test_all_19_ggufs_accounted_for_in_inventory_and_manifest)
+[REAL ARTIFACT CHECK] Verifies all 19 GGUF entries, sizes, and 64-char SHA-256 hashes. ... ok
+test_real_llama_server_load_health_and_unload_recovery (tests.integration.test_stage04_foundation.TestStage04Foundation
+.test_real_llama_server_load_health_and_unload_recovery)
+[REAL PROCESS INTEGRATION] Spawns llama-server.exe with Qwen3-0.6B-tools under ResourceGuard. ... 
+C:\Python314\Lib\tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'Service Unavailable'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_admin_enrollment_is_one_time_and_users_cannot_elevate_or_spoof_permission (tests.integration.test_stage05_api_and_
+brain.TestStage05ApiSecurityAndContracts.test_admin_enrollment_is_one_time_and_users_cannot_elevate_or_spoof_permission
+) ... ok
+test_cannot_register_existing_identity_or_login_with_wrong_password (tests.integration.test_stage05_api_and_brain.TestS
+tage05ApiSecurityAndContracts.test_cannot_register_existing_identity_or_login_with_wrong_password) ... ok
+test_concurrent_user_registration_allows_exactly_one_winner (tests.integration.test_stage05_api_and_brain.TestStage05Ap
+iSecurityAndContracts.test_concurrent_user_registration_allows_exactly_one_winner) ... ok
+test_cross_user_isolation_and_non_admin_rbac_rejected_with_403 (tests.integration.test_stage05_api_and_brain.TestStage0
+5ApiSecurityAndContracts.test_cross_user_isolation_and_non_admin_rbac_rejected_with_403) ... ok
+test_health_endpoint_protected_and_tokens_verified_including_revocation_and_expiry (tests.integration.test_stage05_api_
+and_brain.TestStage05ApiSecurityAndContracts.test_health_endpoint_protected_and_tokens_verified_including_revocation_an
+d_expiry) ... ok
+test_e2e_authenticated_message_real_llama_server_and_persistence (tests.integration.test_stage05_e2e_real_inference.Tes
+tStage05RealE2EInference.test_e2e_authenticated_message_real_llama_server_and_persistence) ... 
+C:\Python314\Lib\tempfile.py:484: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'Service Unavailable'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_real_five_workers_execution_and_ram_gating (tests.integration.test_stage05_e2e_real_inference.TestStage05RealE2EIn
+ference.test_real_five_workers_execution_and_ram_gating) ... DENIED load for qwen2_5_1_5b_instruct: available=4.34 GiB 
+< required_preload=4.92 GiB (projected_after=2.67 GiB, floor=3.00 GiB, est_rss=1.66 GiB).
+DENIED load for qwen2_5_coder_1_5b: available=4.34 GiB < required_preload=4.41 GiB (projected_after=3.18 GiB, 
+floor=3.00 GiB, est_rss=1.16 GiB).
+ok
+test_auth_state_signing_key_and_revocations_survive_clean_restart (tests.integration.test_stage05_persistence_restart.T
+estStage05PersistenceRestart.test_auth_state_signing_key_and_revocations_survive_clean_restart) ... ok
+test_production_mode_forbids_in_memory_and_missing_key_fails_securely (tests.integration.test_stage05_persistence_resta
+rt.TestStage05PersistenceRestart.test_production_mode_forbids_in_memory_and_missing_key_fails_securely) ... ok
+test_central_brain_never_silently_falls_back_to_cloud_without_consent (tests.unit.test_central_brain_and_providers.Test
+CentralBrainAndProviders.test_central_brain_never_silently_falls_back_to_cloud_without_consent) ... DENIED load for 
+qwen2_5_1_5b_instruct: available=4.30 GiB < required_preload=4.92 GiB (projected_after=2.63 GiB, floor=3.00 GiB, 
+est_rss=1.66 GiB).
+ok
+test_explicit_cloud_consent_required_and_blocks_provider_switching_or_reuse (tests.unit.test_central_brain_and_provider
+s.TestCentralBrainAndProviders.test_explicit_cloud_consent_required_and_blocks_provider_switching_or_reuse) ... 
+Approved provider p1 rate-limited; cooling down 60s
+Cloud privacy gate blocked sensitive content for provider=p2
+ok
+test_personality_loading_and_multilingual_prompt (tests.unit.test_central_brain_and_providers.TestCentralBrainAndProvid
+ers.test_personality_loading_and_multilingual_prompt) ... ok
+test_real_provider_request_and_response_parsing_for_gemini_groq_openrouter (tests.unit.test_central_brain_and_providers
+.TestCentralBrainAndProviders.test_real_provider_request_and_response_parsing_for_gemini_groq_openrouter) ... ok
+test_untrusted_tool_validation_blocks_dangerous_actions (tests.unit.test_central_brain_and_providers.TestCentralBrainAn
+dProviders.test_untrusted_tool_validation_blocks_dangerous_actions) ... Blocked unauthorized tool call: shell_exec
+ok
+test_free_online_first_then_local_fallback 
+(tests.unit.test_free_router_policy.TestFreeRouterPolicy.test_free_online_first_then_local_fallback) ... ok
+test_paid_authorized_respects_spend_cap 
+(tests.unit.test_free_router_policy.TestFreeRouterPolicy.test_paid_authorized_respects_spend_cap) ... ok
+test_paid_blocked_by_default (tests.unit.test_free_router_policy.TestFreeRouterPolicy.test_paid_blocked_by_default) 
+... ok
+test_approved_memory_requires_explicit_approval_and_rejects_biometrics 
+(tests.unit.test_memory_store.TestMemoryStore.test_approved_memory_requires_explicit_approval_and_rejects_biometrics) 
+... ok
+test_cross_user_isolation_and_sql_injection_resistance 
+(tests.unit.test_memory_store.TestMemoryStore.test_cross_user_isolation_and_sql_injection_resistance) ... ok
+test_knowledge_search_export_retention_backup_restore_and_deletion 
+(tests.unit.test_memory_store.TestMemoryStore.test_knowledge_search_export_retention_backup_restore_and_deletion) ... 
+ok
+test_schema_migration_and_conversation_persistence_across_reopen 
+(tests.unit.test_memory_store.TestMemoryStore.test_schema_migration_and_conversation_persistence_across_reopen) ... ok
+test_excluded_models_not_returned_in_active_candidates 
+(tests.unit.test_model_registry.TestModelRegistry.test_excluded_models_not_returned_in_active_candidates) ... ok
+test_missing_file_and_bad_sha256_return_false 
+(tests.unit.test_model_registry.TestModelRegistry.test_missing_file_and_bad_sha256_return_false) ... ok
+test_registry_loads_and_has_single_primary_router 
+(tests.unit.test_model_registry.TestModelRegistry.test_registry_loads_and_has_single_primary_router) ... ok
+test_rejects_duplicate_model_ids (tests.unit.test_model_registry.TestModelRegistry.test_rejects_duplicate_model_ids) 
+... ok
+test_rejects_invalid_registry_json_missing_fields 
+(tests.unit.test_model_registry.TestModelRegistry.test_rejects_invalid_registry_json_missing_fields) ... ok
+test_allows_0_6b_when_headroom_sufficient 
+(tests.unit.test_resource_guard.TestResourceGuard.test_allows_0_6b_when_headroom_sufficient) ... ok
+test_blocks_1_5b_when_projected_ram_breaches_3gib 
+(tests.unit.test_resource_guard.TestResourceGuard.test_blocks_1_5b_when_projected_ram_breaches_3gib) ... DENIED load 
+for qwen2_5_1_5b_instruct: available=4.00 GiB < required_preload=4.92 GiB (projected_after=2.33 GiB, floor=3.00 GiB, 
+est_rss=1.66 GiB).
+ok
+test_blocks_vlm_4_1gib_unless_7_52gib_free_with_0_50_margin 
+(tests.unit.test_resource_guard.TestResourceGuard.test_blocks_vlm_4_1gib_unless_7_52gib_free_with_0_50_margin) ... 
+DENIED load for qwen2_5_vl_3b: available=7.50 GiB < required_preload=7.52 GiB (projected_after=3.49 GiB, floor=3.00 
+GiB, est_rss=4.01 GiB).
+ok
+test_cannot_allow_multiple_primary_llms 
+(tests.unit.test_resource_guard.TestResourceGuard.test_cannot_allow_multiple_primary_llms) ... ok
+test_cannot_lower_safety_floor_below_3gib 
+(tests.unit.test_resource_guard.TestResourceGuard.test_cannot_lower_safety_floor_below_3gib) ... ok
+test_cross_instance_abort_commit_and_unload_recovery 
+(tests.unit.test_resource_guard.TestResourceGuard.test_cross_instance_abort_commit_and_unload_recovery) ... ok
+test_cross_instance_primary_llm_limit_and_heavy_exclusivity 
+(tests.unit.test_resource_guard.TestResourceGuard.test_cross_instance_primary_llm_limit_and_heavy_exclusivity) ... ok
+test_cross_instance_shared_state_and_simultaneous_load_prevention 
+(tests.unit.test_resource_guard.TestResourceGuard.test_cross_instance_shared_state_and_simultaneous_load_prevention) 
+... DENIED load for qwen3_embedding_0_6b: simultaneous load blocked (qwen3_0_6b_tools is currently loading).
+DENIED load for qwen3_embedding_0_6b: simultaneous load blocked (qwen3_0_6b_tools is currently loading).
+ok
+test_heavy_exclusive_requires_unload_first_and_recovers_after_unload (tests.unit.test_resource_guard.TestResourceGuard.
+test_heavy_exclusive_requires_unload_first_and_recovers_after_unload) ... ok
+test_post_load_health_detects_unexpected_ram_breach 
+(tests.unit.test_resource_guard.TestResourceGuard.test_post_load_health_detects_unexpected_ram_breach) ... BREACH 
+after loading qwen2_5_1_5b_instruct: host available RAM 2.60 GiB < 3.00 GiB floor; unload required.
+ok
+test_reset_for_tests_refuses_while_active_unless_forced_and_no_stale_lock_on_exception (tests.unit.test_resource_guard.
+TestResourceGuard.test_reset_for_tests_refuses_while_active_unless_forced_and_no_stale_lock_on_exception) ... ok
+test_simultaneous_loading_lock_and_abort_recovery 
+(tests.unit.test_resource_guard.TestResourceGuard.test_simultaneous_loading_lock_and_abort_recovery) ... DENIED load 
+for qwen3_embedding_0_6b: simultaneous load blocked (qwen3_0_6b_tools is currently loading).
+ok
+test_failure_retries_and_releases_resource_guard_on_failure (tests.unit.test_worker_orchestrator.TestWorkerOrchestrator
+.test_failure_retries_and_releases_resource_guard_on_failure) ... ok
+test_insufficient_ram_sets_waiting_for_resource_and_no_stale_lock (tests.unit.test_worker_orchestrator.TestWorkerOrches
+trator.test_insufficient_ram_sets_waiting_for_resource_and_no_stale_lock) ... DENIED load for qwen2_5_1_5b_instruct: 
+available=4.00 GiB < required_preload=4.92 GiB (projected_after=2.33 GiB, floor=3.00 GiB, est_rss=1.66 GiB).
+ok
+test_permission_gate_and_cancellation 
+(tests.unit.test_worker_orchestrator.TestWorkerOrchestrator.test_permission_gate_and_cancellation) ... ok
+test_task_lifecycle_and_duplicate_prevention 
+(tests.unit.test_worker_orchestrator.TestWorkerOrchestrator.test_task_lifecycle_and_duplicate_prevention) ... ok
+test_worker_registration_toggle_and_capability_matching 
+(tests.unit.test_worker_orchestrator.TestWorkerOrchestrator.test_worker_registration_toggle_and_capability_matching) 
+... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 29.837s
+
+OK
